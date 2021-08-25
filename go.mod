@@ -33,7 +33,7 @@ require (
 	github.com/gorilla/mux v1.7.4 // indirect
 	github.com/hooklift/gowsdl v0.4.0
 	github.com/infobloxopen/infoblox-go-client v1.1.1
-	github.com/linki/instrumented_http v0.2.0
+	github.com/linki/instrumented_http v0.3.0
 	github.com/linode/linodego v0.19.0
 	github.com/maxatome/go-testdeep v1.4.0
 	github.com/miekg/dns v1.1.36-0.20210109083720-731b191cabd1
