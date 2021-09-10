@@ -34,7 +34,7 @@ require (
 	github.com/hooklift/gowsdl v0.4.0
 	github.com/infobloxopen/infoblox-go-client v1.1.1
 	github.com/linki/instrumented_http v0.2.0
-	github.com/linode/linodego v0.19.0
+	github.com/linode/linodego v0.32.1
 	github.com/maxatome/go-testdeep v1.4.0
 	github.com/miekg/dns v1.1.36-0.20210109083720-731b191cabd1
 	github.com/nesv/go-dynect v0.6.0
